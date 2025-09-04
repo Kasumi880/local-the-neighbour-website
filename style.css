@@ -172,7 +172,8 @@ footer {
     padding: 0;
     padding-top: 50px;
     list-style: none;
-    font-size: 2rem;   
+    font-size: 2rem;
+    margin: 40px;   
 
 }
 
@@ -218,4 +219,26 @@ footer {
 
 .frame {
     border: 1px solid rgb(51, 230, 224);
+}
+
+/* Contact page */
+.contact-form{
+    text-align: left;
+    width: 400px;
+    margin: 0 auto;
+    margin-top: 40px;
+    margin-bottom: 16px;
+}
+
+.contact-form-item{
+    display: flex;
+}
+
+label,
+input{
+    margin: 16px;
+}
+
+.contact-form-item .message{
+    width: 240px;
 }
