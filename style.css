@@ -1,10 +1,14 @@
 
-
 html, body {
     margin: 0;
-    padding: 0;
+    padding: 60px;
     background-color: black;
     color: #fff;
+}
+html.index,
+body.index {
+    margin: 0;
+    padding: 0;
 }
 
 a {
@@ -86,6 +90,14 @@ a {
     color: #fff;
 
 }
+
+.menu li:hover > a{
+    border-radius: 5px;
+    outline: 1px solid #fff;
+    outline-offset: 1px;
+
+}
+
 .introImag {
     margin-left: 0;
     width: 40%;
@@ -96,8 +108,114 @@ a {
     height: auto;
 }
 
+.intro .text-link{
+    margin-top: 16px;
+}
+
+/* Mutural */
+.text-link{
+    color: royalblue;
+}
+
+.text-link:hover{
+    text-decoration: underline;
+}
+
 footer {
     text-align: center;
     padding: 5px;
     color: #fff;
+}
+
+/* News */
+.main_latest{
+    margin: 100px 100px;
+}
+
+.submain_latest.gig_section{
+    display: flex;
+    width:  100%;
+    height: auto;
+    gap: 50px;
+    justify-content: center;
+    margin-top: 100px;
+    margin-bottom: 50px;
+
+}
+
+.submain_latest.gig_section img{
+    width: 300px;
+    height: auto;
+}
+.submain_latest.text_section{
+    margin-left: 300px;
+    margin-bottom: 50px;
+}
+.submain_latest.text_section p{
+ color: gray;
+ font-size: medium;
+ 
+}
+
+
+.submain_latest.video_section{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    margin-bottom: 50px;
+    width: 100%;
+}
+
+/* Live */
+.live_list{
+    margin: 0;
+    padding: 0;
+    padding-top: 50px;
+    list-style: none;
+    font-size: 2rem;   
+
+}
+
+.live_list li{
+    margin: 0;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 40px;
+    border: 1px solid white;
+    
+    
+}
+
+.live_list .live-item-label{
+    margin-right: 24px;
+}
+
+
+/* Music Video */
+.containerVideo{
+    display: flex;
+    align-items: center;
+    align-content: center;
+    gap: 2rem;
+    margin: 60px;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+
+
+.musicVideoR,
+.musicVideoL {
+    margin-left: 0;
+    width: 30%;
+    height: auto;
+}
+.musicVideoR img,
+.musicVideoL img{
+    width: 100%;
+    height: auto;
+}
+
+.frame {
+    border: 1px solid rgb(51, 230, 224);
 }
